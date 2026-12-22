@@ -1,0 +1,31 @@
+All runs watch the same live Claude worker in one 'sleep 400' turn. base = commit ed7ea46a, given a copy of the record in its own format (no since).
+The '1797916573s' turn-open figures are a display slip for records without since; those turns were 125s old. The first new-watcher run ended on a one-time re-arm notice and was repeated (last block).
+
+== base-watcher: watcher from /private/tmp/fm-lab.livetest1/base, up to 25s, FM_BUSY_TURN_MAX_SECS=290 FM_STALE_ESCALATE_SECS=8
+record: v1 gen=g1797916002.27559.27718 seq=4 state=busy source=claude-hook event=user-prompt-submit ts=1797916448
+at start: turn open 1797916573s, last completed turn 420s ago
+result after 15s: watcher exited 0
+stdout: stale: primary:fm-live1 (idle 11s, possible wedge, escalation 1)
+stderr: 
+timers: .wedge-escalations-v3.78d21fe10705e5a31aa1976a22e6d9af7fe166633aad8481957d6f47365abcbd 
+== new-watcher: watcher from <worktree>, up to 25s, FM_BUSY_TURN_MAX_SECS=290 FM_STALE_ESCALATE_SECS=8
+record: v1 gen=g1797916002.27559.27718 seq=4 state=busy source=claude-hook event=user-prompt-submit since=1797916448 ts=1797916448
+at start: turn open 125s, last completed turn 420s ago
+result after 3s: watcher exited 0
+stdout: check: rearm-resurface
+stderr: 
+timers: 
+== new-watcher-old-format-record: watcher from <worktree>, up to 25s, FM_BUSY_TURN_MAX_SECS=290 FM_STALE_ESCALATE_SECS=8
+record: v1 gen=g1797916002.27559.27718 seq=4 state=busy source=claude-hook event=user-prompt-submit ts=1797916448
+at start: turn open 1797916573s, last completed turn 420s ago
+result after 25s: watcher still quiet, no wake
+stdout: 
+stderr: 
+timers: 
+== new-watcher: watcher from <worktree>, up to 25s, FM_BUSY_TURN_MAX_SECS=290 FM_STALE_ESCALATE_SECS=8
+record: v1 gen=g1797916002.27559.27718 seq=4 state=busy source=claude-hook event=user-prompt-submit since=1797916448 ts=1797916448
+at start: turn open 159s, last completed turn 454s ago
+result after 25s: watcher still quiet, no wake
+stdout: 
+stderr: 
+timers: 

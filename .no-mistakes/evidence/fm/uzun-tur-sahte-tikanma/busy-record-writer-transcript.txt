@@ -1,0 +1,41 @@
+--- claude
+claude-hook busy/user-prompt-submit -> v1 seq=2 state=busy source=claude-hook event=user-prompt-submit since=1797916636 ts=1797916636
+  default read: [busy claude-hook user-prompt-submit 2]  with-since: [busy claude-hook user-prompt-submit 2 1797916636]
+claude-hook busy/user-prompt-submit -> v1 seq=3 state=busy source=claude-hook event=user-prompt-submit since=1797916638 ts=1797916638
+  default read: [busy claude-hook user-prompt-submit 3]  with-since: [busy claude-hook user-prompt-submit 3 1797916638]
+--- gemini
+gemini-hook busy/before-agent -> v1 seq=2 state=busy source=gemini-hook event=before-agent since=1797916636 ts=1797916636
+  default read: [busy gemini-hook before-agent 2]  with-since: [busy gemini-hook before-agent 2 1797916636]
+gemini-hook busy/before-agent -> v1 seq=3 state=busy source=gemini-hook event=before-agent since=1797916638 ts=1797916638
+  default read: [busy gemini-hook before-agent 3]  with-since: [busy gemini-hook before-agent 3 1797916638]
+--- opencode
+opencode-plugin busy/session-busy -> v1 seq=2 state=busy source=opencode-plugin event=session-busy since=1797916636 ts=1797916636
+  default read: [busy opencode-plugin session-busy 2]  with-since: [busy opencode-plugin session-busy 2 1797916636]
+opencode-plugin busy/session-retry -> v1 seq=3 state=busy source=opencode-plugin event=session-retry since=1797916636 ts=1797916638
+  default read: [busy opencode-plugin session-retry 3]  with-since: [busy opencode-plugin session-retry 3 1797916636]
+opencode-plugin busy/session-retry -> v1 seq=4 state=busy source=opencode-plugin event=session-retry since=1797916636 ts=1797916640
+  default read: [busy opencode-plugin session-retry 4]  with-since: [busy opencode-plugin session-retry 4 1797916636]
+opencode-plugin idle/session-idle -> v1 seq=5 state=idle source=opencode-plugin event=session-idle since=1797916642 ts=1797916642
+  default read: [idle opencode-plugin session-idle 5]  with-since: [idle opencode-plugin session-idle 5 1797916642]
+opencode-plugin busy/session-busy -> v1 seq=6 state=busy source=opencode-plugin event=session-busy since=1797916644 ts=1797916644
+  default read: [busy opencode-plugin session-busy 6]  with-since: [busy opencode-plugin session-busy 6 1797916644]
+--- polytoken
+polytoken-hook busy/pre-user-prompt -> v1 seq=2 state=busy source=polytoken-hook event=pre-user-prompt since=1797916636 ts=1797916636
+  default read: [busy polytoken-hook pre-user-prompt 2]  with-since: [busy polytoken-hook pre-user-prompt 2 1797916636]
+polytoken-hook busy/pre-model-turn -> v1 seq=3 state=busy source=polytoken-hook event=pre-model-turn since=1797916636 ts=1797916638
+  default read: [busy polytoken-hook pre-model-turn 3]  with-since: [busy polytoken-hook pre-model-turn 3 1797916636]
+polytoken-hook busy/pre-user-prompt -> v1 seq=4 state=busy source=polytoken-hook event=pre-user-prompt since=1797916640 ts=1797916640
+  default read: [busy polytoken-hook pre-user-prompt 4]  with-since: [busy polytoken-hook pre-user-prompt 4 1797916640]
+--- adversarial records
+seq=1 state=busy source=claude-hook event=x since=08 ts=100
+  default read: [malformed]  with-since: [malformed]
+seq=1 state=busy source=claude-hook event=x since=abc ts=100
+  default read: [malformed]  with-since: [malformed]
+seq=1 state=busy source=claude-hook event=x since=-5 ts=100
+  default read: [malformed]  with-since: [malformed]
+seq=7 state=busy source=claude-hook event=x ts=100
+  default read: [busy claude-hook x 7]  with-since: [busy claude-hook x 7 100]
+stale gen
+  default read: [gen-mismatch]  with-since: [gen-mismatch]
+stale-gen write refused: error: stale busy-state gen for bad (event rejected)
+rc=1

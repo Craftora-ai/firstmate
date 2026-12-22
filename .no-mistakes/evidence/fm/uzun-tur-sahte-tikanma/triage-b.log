@@ -1,0 +1,5 @@
+1..3
+ok - an aborted run is superseded by a newer busy verdict only under the opt-in flag
+ok - provably-working non-terminal stale is absorbed on first sight, then wedge-escalated past the threshold
+ok - a pane becoming active again resets the consecutive wedge-escalation counter
+FM_TEST_COMPLETE

@@ -1,0 +1,3 @@
+1..1
+ok - opted-in current stream silence uses inspection delay across changing panes; disabled, tool, and foreign phases do not
+FM_TEST_COMPLETE

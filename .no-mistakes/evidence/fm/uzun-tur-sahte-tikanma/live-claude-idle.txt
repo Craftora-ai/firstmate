@@ -1,0 +1,18 @@
+### Worker finished, pane idle
+(drained and acknowledged wakes: rc 0)
+== idle-1: watcher from <worktree>, up to 20s, FM_BUSY_TURN_MAX_SECS=150 FM_STALE_ESCALATE_SECS=8
+record: v1 gen=g1797916002.27559.27718 seq=6 state=idle source=claude-hook event=stop since=1797916712 ts=1797916712
+at start: turn open 7s, last completed turn 7s ago
+result after 5s: watcher exited 0
+stdout: signal: /private/tmp/fm-lab.livetest1/state/live1.turn-ended
+stderr: 
+timers: 
+(drained and acknowledged wakes: rc 0)
+== idle-2: watcher from <worktree>, up to 20s, FM_BUSY_TURN_MAX_SECS=150 FM_STALE_ESCALATE_SECS=8
+record: v1 gen=g1797916002.27559.27718 seq=6 state=idle source=claude-hook event=stop since=1797916712 ts=1797916712
+at start: turn open 14s, last completed turn 14s ago
+result after 11s: watcher exited 0
+stdout: stale: primary:fm-live1
+stderr: 
+timers: 
+(drained and acknowledged wakes: rc 0)

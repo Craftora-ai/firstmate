@@ -1,0 +1,9 @@
+### OpenCode-style worker re-reporting busy every 3s in one turn (bound 30s)
+== repeated-busy: watcher from <worktree>, up to 55s, FM_BUSY_TURN_MAX_SECS=30 FM_STALE_ESCALATE_SECS=8
+record: v1 gen=g1797916002.27559.27718 seq=7 state=busy source=opencode-plugin event=session-busy since=1797916712 ts=1797916712
+at start: turn open 0s, last completed turn 559s ago
+result after 40s: watcher exited 0
+stdout: stale: primary:fm-live1 (idle 9s, possible wedge, escalation 1)
+stderr: 
+timers: .wedge-escalations-v3.78d21fe10705e5a31aa1976a22e6d9af7fe166633aad8481957d6f47365abcbd 
+record at end: v1 gen=g1797916002.27559.27718 seq=21 state=busy source=opencode-plugin event=session-retry since=1797916712 ts=1797916756

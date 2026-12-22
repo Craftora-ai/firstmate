@@ -1,0 +1,17 @@
+INVALID COMPARISON, superseded by live-claude-fresh-turn-before-after.txt: here the base watcher was reading a record with the new since field, which it rejects as malformed.
+
+== base-fresh: watcher from /private/tmp/fm-lab.livetest1/base, up to 30s, FM_BUSY_TURN_MAX_SECS=150 FM_STALE_ESCALATE_SECS=8
+record: v1 gen=g1797916002.27559.27718 seq=4 state=busy source=claude-hook event=user-prompt-submit since=1797916448 ts=1797916448
+at start: turn open 27s, last completed turn 322s ago
+result after 30s: watcher still quiet, no wake
+stdout: 
+stderr: 
+timers: 
+(drained and acknowledged wakes: rc 0)
+== head-fresh: watcher from <worktree>, up to 30s, FM_BUSY_TURN_MAX_SECS=150 FM_STALE_ESCALATE_SECS=8
+record: v1 gen=g1797916002.27559.27718 seq=4 state=busy source=claude-hook event=user-prompt-submit since=1797916448 ts=1797916448
+at start: turn open 61s, last completed turn 356s ago
+result after 30s: watcher still quiet, no wake
+stdout: 
+stderr: 
+timers: 

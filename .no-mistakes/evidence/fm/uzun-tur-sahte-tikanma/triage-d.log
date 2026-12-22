@@ -1,0 +1,22 @@
+1..20
+ok - away mode hands a busy declared pause to the daemon as a plain stale, and lifting the declaration restores the wedge escalation
+ok - away mode wakes the daemon once per declaration for a busy pane whose footer ticks on every capture
+ok - away-mode heartbeat keeps daemon triage and idle backoff accounting
+ok - AFK changed paused panes hand off plain stale identities for daemon-owned pause triage
+ok - with .afk present the watcher reverts to one-shot so the daemon owns triage (no double-triage)
+ok - an afk signal records its captured heartbeat endpoint
+ok - the liveness beacon stays fresh while the watcher absorbs benign wakes (fm-guard never false-alarms)
+ok - a busy pane under a declared pause is rechecked on the long cadence, and lifting the pause restores the wedge escalation
+ok - a busy worker below the turn-age bound remains working with no escalation
+ok - a busy worker whose pane hash changes every poll still escalates once its completed-turn age reaches the bound
+ok - the production default busy-turn-age bound is 3600s (5min under does not wedge, 66min over does)
+ok - native progress resets busy age without a completed turn or notification
+ok - repeated busy turn-age escalations reuse the existing escalation counter and demand deep inspection at the threshold
+ok - a busy worker with a stable pane hash still escalates once its completed-turn age reaches the bound
+ok - touching a busy worker's completed-turn marker resets the age and prevents an old-age escalation
+ok - the cleanup marker-lock bound is decimal and zero falls back to the default
+ok - a closed picker drops the saved dialog name, and the stale stays ordinary
+ok - a pane on the exit picker is a named stale, from the one capture the poll already takes
+ok - a pane on the exit picker keeps the wedge ladder, and the name follows demand-deep-inspection
+ok - the heartbeat backstop surfaces a captain event hidden behind a later routine append
+FM_TEST_COMPLETE

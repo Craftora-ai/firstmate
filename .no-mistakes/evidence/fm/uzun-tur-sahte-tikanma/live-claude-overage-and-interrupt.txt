@@ -1,0 +1,29 @@
+### A turn genuinely open past the bound
+== new-watcher-over-age: watcher from <worktree>, up to 25s, FM_BUSY_TURN_MAX_SECS=150 FM_STALE_ESCALATE_SECS=8
+record: v1 gen=g1797916002.27559.27718 seq=4 state=busy source=claude-hook event=user-prompt-submit since=1797916448 ts=1797916448
+at start: turn open 207s, last completed turn 502s ago
+result after 12s: watcher exited 0
+stdout: stale: primary:fm-live1 (idle 8s, possible wedge, escalation 1)
+stderr: 
+timers: .wedge-escalations-v3.78d21fe10705e5a31aa1976a22e6d9af7fe166633aad8481957d6f47365abcbd 
+worker after the wake (inspection only, still running): ⏺ Running sleep 400 · 3m 37s
+(drained and acknowledged wakes: rc 0)
+### Interrupt that turn by hand, then prompt again
+record after Escape:      v1 gen=g1797916002.27559.27718 seq=4 state=busy source=claude-hook event=user-prompt-submit since=1797916448 ts=1797916448
+record after new prompt:  v1 gen=g1797916002.27559.27718 seq=5 state=busy source=claude-hook event=user-prompt-submit since=1797916674 ts=1797916674
+== new-watcher-after-interrupt: watcher from <worktree>, up to 22s, FM_BUSY_TURN_MAX_SECS=150 FM_STALE_ESCALATE_SECS=8
+record: v1 gen=g1797916002.27559.27718 seq=5 state=busy source=claude-hook event=user-prompt-submit since=1797916674 ts=1797916674
+at start: turn open 4s, last completed turn 525s ago
+result after 22s: watcher still quiet, no wake
+stdout: 
+stderr: 
+timers: 
+  No result recorded for 1 call
+  ⎿  $ sleep 400
+  ⎿  Interrupted · What should Claude do instead?
+❯ Run: sleep 35
+⏺ Running sleep 35 · 25s
+  ⎿  $ sleep 35 (26s)
+     (ctrl+b twice to run in background)
+· Doodling… (27s · ↓ 75 tokens)
+  ⎿  Tip: Run /doctor prompt-audit to tune CLAUDE.md and skills for Sonnet 5.6

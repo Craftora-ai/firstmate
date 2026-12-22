@@ -1,0 +1,28 @@
+1..21
+ok - heartbeat backstop fail-safe surfaces a captain-relevant status the per-wake path missed
+ok - a heartbeat with no captain-relevant change is absorbed and backs off the cadence
+ok - matching non-terminal stale suppressors repair missing or corrupt stale-since timers
+ok - a captured process-event result wakes a healthy watcher proactively, with no manual drain
+ok - process-event queue keys surface under their own headlines
+ok - every launch-failure episode is delivered under the failed-to-start headline
+ok - marker failure exits through the shared wake owner, releases its lock, and replays later
+ok - complete process-event queue keys map to distinct seen markers
+/private/tmp/fm-lab.livetest1/head/bin/fm-push-transition-lib.sh: line 102: echo: write error: Broken pipe
+/private/tmp/fm-lab.livetest1/head/tests/wake-helpers.sh: line 346: 25125 Killed: 9                  PATH="$dir/fakebin:$PATH" FM_HOME="$dir" FM_PROCEVENT_CLAIM_ROOT="$dir/claims" FM_CREW_STATE_BIN="$dir/fakebin/fm-crew-state.sh" FM_POLL=0.2 FM_SIGNAL_GRACE=1 FM_CHECK_INTERVAL=999999 FM_HEARTBEAT=999999 "$WATCH" > "$out"
+/private/tmp/fm-lab.livetest1/head/tests/wake-helpers.sh: line 346: 30687 Killed: 9                  PATH="$dir/fakebin:$PATH" FM_HOME="$dir" FM_PROCEVENT_CLAIM_ROOT="$dir/claims" FM_CREW_STATE_BIN="$dir/fakebin/fm-crew-state.sh" FM_POLL=0.2 FM_SIGNAL_GRACE=1 FM_CHECK_INTERVAL=999999 FM_HEARTBEAT=999999 "$WATCH" > "$out"
+ok - surfacing failures replay until post-handling acknowledgement
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 1 --recovery-generation 37591.1797916281.BFUrGB
+ok - queue revalidation, proactive output, and marker commit serialize with drain
+ok - an unacknowledged process-event result re-drains until handling is acknowledged
+ok - picker text quoted above a composer stays an ordinary stale
+ok - a second mate on the exit picker stays quiet, and the poll does not capture the pane
+ok - a secondmate's own home supervision churn is not crew write evidence, so a pane recording that home keeps the unchanged escalation schedule
+ok - TERM stops a watcher blocked inside a poll and still runs its cleanup
+watcher: recovery state could not be persisted; retaining stale lock evidence
+ok - TERM stops a watcher whose downtime-marker lock is held, retaining stale evidence
+ok - both first-sight paths through a captain-relevant status drop a finished write-deferral chain with the idle window
+ok - an idle-window timer repair drops a finished write-deferral chain, so the next deferral gets a fresh re-surface window
+ok - triage log capping handles wc byte counts with leading spaces
+ok - a quiet pane writing its own worktree is deferred, while one writing nothing still wedge-escalates on the unchanged schedule
+ok - a write deferral re-surfaces once on the bounded pause cadence, so a churning worktree cannot stay invisible
+FM_TEST_COMPLETE
