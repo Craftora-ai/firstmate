@@ -1,0 +1,31 @@
+=== head / planned === lab=/private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.CAtoSP
+$ fm-watch-arm.sh
+watcher: started pid=67836 (beacon fresh)
+$ echo 'done: scout one finished' >> scout.status
+watcher: started pid=67836 (beacon fresh)
+signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.CAtoSP/state/scout.status
+$ fm-watch-arm.sh
+watcher: started pid=83389 (beacon fresh)
+check: rearm-resurface
+(recovery wake; drain, ack, arm again)
+1797918936	2	signal	scout.status	signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.CAtoSP/state/scout.status
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 2 --recovery-generation 67836.1797918935.GA1dui
+wake annotation: latest wake-EVENT observed at drain, not current state: scout.status: done [at=1797918930]: scout one finished
+STATUS OUTCOME BACKSTOP (newest captain-facing task event has no covering branch outcome):
+scout done [at=1797918930]: scout one finished
+$ fm-wake-drain.sh --ack-through 2 --recovery-generation 67836.1797918935.GA1dui
+watcher: started pid=2875 (beacon fresh)
+$ drain+ack
+$ fm-wake-drain.sh 
+marker after ack: acked:handling:67836.1797918935.GA1dui
+$ fm-watch-arm.sh --restart
+-- 8s later
+watcher: started pid=21336 (beacon fresh)
+marker: acked:handling:67836.1797918935.GA1dui
+arm: still parked
+$ echo 'done: new scout completion' >> scout2.status
+watcher: started pid=21336 (beacon fresh)
+signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.CAtoSP/state/scout2.status
+marker: pending:downtime:21336.1797918989.lBd2Yn
+arm: EXITED (woke the operator)
+=== end

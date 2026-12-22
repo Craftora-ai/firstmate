@@ -1,0 +1,4 @@
+1..1
+ok - host+hook: a successor close that lands during main's turn is delivered at the next turn end
+FM_TEST_COMPLETE
+exit=0 secs=65

@@ -1,0 +1,9 @@
+1..6
+ok - host: a compaction abandoned at the park boundary is not marked done
+ok - host: the park ends itself with a boundary wake and a stopped watcher
+ok - host: the park boundary hands an acknowledged episode back as announced
+ok - host: waiting closes cannot carry the park past its boundary
+ok - host: a close whose margin runs out while the successor starts reaches main at the boundary without a turn
+ok - host: an owner's later park limit lets a turn outlive the boundary, and no other limit does
+FM_TEST_COMPLETE
+exit=0 secs=160

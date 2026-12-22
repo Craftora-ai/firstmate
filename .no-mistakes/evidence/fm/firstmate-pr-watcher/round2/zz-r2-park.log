@@ -1,0 +1,5 @@
+1..2
+ok - host: the park ends itself with a boundary wake and a stopped watcher
+ok - host: the park boundary hands an acknowledged episode back as announced
+FM_TEST_COMPLETE
+exit=0 secs=14

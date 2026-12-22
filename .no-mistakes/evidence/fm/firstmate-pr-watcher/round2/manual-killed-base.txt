@@ -1,0 +1,27 @@
+=== base / killed === lab=/private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.lGvsuq
+$ fm-watch-arm.sh
+watcher: started pid=67854 (beacon fresh)
+$ echo 'done: scout one finished' >> scout.status
+watcher: started pid=67854 (beacon fresh)
+signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.lGvsuq/state/scout.status
+$ fm-watch-arm.sh
+watcher: started pid=83762 (beacon fresh)
+check: rearm-resurface
+(recovery wake; drain, ack, arm again)
+1797918937	2	signal	scout.status	signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.lGvsuq/state/scout.status
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 2 --recovery-generation 67854.1797918936.p3bsAG
+wake annotation: latest wake-EVENT observed at drain, not current state: scout.status: done [at=1797918931]: scout one finished
+STATUS OUTCOME BACKSTOP (newest captain-facing task event has no covering branch outcome):
+scout done [at=1797918931]: scout one finished
+$ fm-wake-drain.sh --ack-through 2 --recovery-generation 67854.1797918936.p3bsAG
+watcher: started pid=2613 (beacon fresh)
+$ drain+ack
+$ fm-wake-drain.sh 
+marker after ack: acked:handling:67854.1797918936.p3bsAG
+$ kill -KILL 2613; fm-watch-arm.sh
+-- 8s later
+watcher: started pid=20782 (beacon fresh)
+check: rearm-resurface
+marker: announced:downtime:20782.1797918976.M7xL82
+arm: EXITED (woke the operator)
+=== end

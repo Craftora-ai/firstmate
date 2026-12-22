@@ -1,0 +1,4 @@
+1..1
+ok - host+hook: a successor hand-back that cannot take the marker lock delivers the failure notice
+FM_TEST_COMPLETE
+exit=0

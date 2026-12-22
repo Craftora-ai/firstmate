@@ -1,0 +1,3 @@
+not ok - recovery marker read differs under /opt/homebrew/bin/bash (C):
+marker partial-second: helper reject, reference accept:pending:handling:g1
+exit=1

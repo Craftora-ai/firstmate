@@ -1,0 +1,4 @@
+1..1
+ok - host+hook: re-arm delivers new bytes without replaying previously presented fleet history
+FM_TEST_COMPLETE
+exit=0

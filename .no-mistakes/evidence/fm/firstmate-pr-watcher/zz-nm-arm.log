@@ -1,0 +1,26 @@
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 0 --recovery-generation 58662.1797917309.KUDnAD
+ok - watch-arm: malformed recovery state is quarantined without a successor loop
+ok - watch-arm: restart publishes recovery before clearing a reused-pid watcher lock
+ok - watch-arm: --stop ends only this home's watcher and publishes downtime (normal)
+ok - watch-arm: --stop ends only this home's watcher and publishes downtime (record-failure)
+ok - watch-arm: --take-over attaches to a cycle the named arm does not own and leaves it running
+ok - watch-arm: --take-over owns a fresh cycle without a recovery wake and still surfaces queued work
+ok - watch-arm: confirmed takeover with a retained lock (acknowledged)
+ok - watch-arm: confirmed takeover with a retained lock (queued)
+ok - watch-arm: confirmed takeover with a retained lock (corrupt)
+ok - watch-arm: confirmed takeover with a retained lock (extra-field)
+ok - watch-arm: confirmed takeover with a retained lock (handling)
+ok - watch-arm: confirmed takeover with a retained lock (interrupted)
+ok - watch-arm: confirmed takeover with a retained lock (different-owner)
+watcher: secondmate liveness check failed
+ok - watch-arm: takeover preserves self-exit downtime and surfaces a recovery wake
+ok - watch-arm: --take-over of a watcher inside its herdr event wait confirms the stop and resurfaces nothing
+ok - watch-arm: a planned host restart leaves an acknowledged episode closed
+ok - watch-arm: an actionable-check hand-off leaves an acknowledged episode closed
+ok - watch-arm: a non-zero exit with a planned-stop record stays closed
+ok - watch-arm: status 143 with no planned-stop record resurfaces
+ok - watch-arm: a stall eviction of an acknowledged episode resurfaces
+ok - watch-arm: a hangup without a planned-stop record resurfaces
+ok - watch-arm: a watcher killed without cleanup still resurfaces
+FM_TEST_COMPLETE
+exit=0 secs=468

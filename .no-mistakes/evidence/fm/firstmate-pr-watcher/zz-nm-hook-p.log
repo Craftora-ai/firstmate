@@ -1,0 +1,4 @@
+1..1
+ok - host+hook: late acknowledgement (scout, clean) keeps the next scout delivery
+FM_TEST_COMPLETE
+exit=0

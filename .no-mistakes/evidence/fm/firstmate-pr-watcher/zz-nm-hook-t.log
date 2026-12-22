@@ -1,0 +1,4 @@
+1..1
+ok - host+hook: a queued close survives a failed park-boundary hand-back
+FM_TEST_COMPLETE
+exit=0

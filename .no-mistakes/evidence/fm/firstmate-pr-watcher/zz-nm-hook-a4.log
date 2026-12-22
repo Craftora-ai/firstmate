@@ -1,0 +1,5 @@
+1..2
+not ok - boundary write: the Stop hook never returned: 1797917646	start	gen=host-44158-1797917642	primary=claude
+1797917652	boundary	after 60s
+1797917659	boundary	downtime-unrestored
+exit=1 secs=39

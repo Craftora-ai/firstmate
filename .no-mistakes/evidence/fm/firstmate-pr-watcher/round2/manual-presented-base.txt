@@ -1,0 +1,19 @@
+=== base / presented history === lab=/private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.wmNUog
+[append to scout.status] done: scout one finished
+watcher: started pid=52422 (beacon fresh)
+signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.wmNUog/state/scout.status
+[append to scout.status] done: scout one follow-up finished
+$ fm-wake-drain.sh
+1797919011	2	signal	scout.status	signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.wmNUog/state/scout.status
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 2 --recovery-generation 52422.1797919011.Buaf8p
+wake annotation: unread wake-EVENT since last drain, not current state: scout.status: done [at=1797919009]: scout one finished
+wake annotation: latest wake-EVENT observed at drain, not current state: scout.status: done [at=1797919013]: scout one follow-up finished
+STATUS OUTCOME BACKSTOP (newest captain-facing task event has no covering branch outcome):
+scout done [at=1797919013]: scout one follow-up finished
+$ fm-wake-drain.sh --ack-through 2 --recovery-generation 52422.1797919011.Buaf8p
+$ fm-watch-arm.sh
+-- 12s later
+watcher: started pid=62932 (beacon fresh)
+signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.wmNUog/state/scout.status
+arm: EXITED (woke the operator)
+watcher: none running

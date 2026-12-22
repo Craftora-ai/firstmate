@@ -1,0 +1,29 @@
+=== head / presented history === lab=/private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.VHI3rp
+[append to scout.status] done: scout one finished
+watcher: started pid=52418 (beacon fresh)
+signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.VHI3rp/state/scout.status
+[append to scout.status] done: scout one follow-up finished
+$ fm-wake-drain.sh
+1797919011	2	signal	scout.status	signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.VHI3rp/state/scout.status
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 2 --recovery-generation 52418.1797919010.hFbntw
+wake annotation: unread wake-EVENT since last drain, not current state: scout.status: done [at=1797919009]: scout one finished
+wake annotation: latest wake-EVENT observed at drain, not current state: scout.status: done [at=1797919013]: scout one follow-up finished
+STATUS OUTCOME BACKSTOP (newest captain-facing task event has no covering branch outcome):
+scout done [at=1797919013]: scout one follow-up finished
+$ fm-wake-drain.sh --ack-through 2 --recovery-generation 52418.1797919010.hFbntw
+$ fm-watch-arm.sh
+-- 12s later
+watcher: started pid=62741 (beacon fresh)
+arm: still parked
+[append to scout.status] needs-decision: pick A or B
+watcher: started pid=62741 (beacon fresh)
+signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.VHI3rp/state/scout.status
+arm: EXITED (woke the operator)
+1797919031	4	signal	scout.status	needs-decision: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.VHI3rp/state/scout.status
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 4 --recovery-generation 62741.1797919031.TVdNcG
+wake annotation: latest wake-EVENT observed at drain, not current state: scout.status: needs-decision [at=1797919029]: pick A or B
+OPEN DECISIONS (still open, folded from the durable status logs - not just the latest line):
+scout [key=default] needs-decision: pick A or B
+OPEN DECISIONS: close one by answering it: bin/fm-send.sh <task> --resolve-key <key> '<answer>'
+OPEN DECISIONS: <key> is the [key=...] printed before the verb; a token inside a note is prose, not a key.
+watcher: none running

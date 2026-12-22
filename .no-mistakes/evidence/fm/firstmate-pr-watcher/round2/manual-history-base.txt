@@ -1,0 +1,26 @@
+=== base / history === lab=/private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.2CcOdD
+$ fm-watch-arm.sh
+watcher: started pid=67880 (beacon fresh)
+$ echo 'done: scout one finished' >> scout.status
+watcher: started pid=67880 (beacon fresh)
+signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.2CcOdD/state/scout.status
+$ drain+ack
+1797918937	2	signal	scout.status	signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.2CcOdD/state/scout.status
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 2 --recovery-generation 67880.1797918936.GNmQQV
+wake annotation: latest wake-EVENT observed at drain, not current state: scout.status: done [at=1797918931]: scout one finished
+STATUS OUTCOME BACKSTOP (newest captain-facing task event has no covering branch outcome):
+scout done [at=1797918931]: scout one finished
+$ fm-wake-drain.sh --ack-through 2 --recovery-generation 67880.1797918936.GNmQQV
+$ (append "needs-decision: pick A or B" with no watcher running) ; drain+ack
+OPEN DECISIONS (still open, folded from the durable status logs - not just the latest line):
+scout [key=default] needs-decision: pick A or B
+OPEN DECISIONS: close one by answering it: bin/fm-send.sh <task> --resolve-key <key> '<answer>'
+OPEN DECISIONS: <key> is the [key=...] printed before the verb; a token inside a note is prose, not a key.
+$ fm-wake-drain.sh 
+$ fm-watch-arm.sh
+-- 12s later
+watcher: started pid=1237 (beacon fresh)
+signal: /private/var/folders/tw/46_l9d8906zc06kfjnmjpwqc0000gn/T/fm-lab.2CcOdD/state/scout.status
+marker: pending:downtime:1237.1797918965.5fW7GE
+arm: EXITED (woke the operator)
+=== end

@@ -1,0 +1,19 @@
+1..16
+ok - host+hook: a main-only close after a handled turn restores inherited handling and rewakes main
+ok - host+hook: a driver returning to an idle worker is stale-handled while attended
+ok - host+hook: boundary survives a lost continuation, retries, and transfers one watcher after acknowledgement
+ok - host+hook: an acknowledged hand-back at the turn keeps its pass-through row
+ok - host+hook: hand-back retry submits only to the idle owning herdr pane without replacing human input
+ok - host+hook: a successor that closes during a held engine turn does not suppress the branch-outcome rewake
+ok - host+hook: a refused hand-back on an announced handling marker becomes a delivered failure notice
+ok - host+hook: an inbox note queued while the host is parked on a handled wake's successor rewakes main
+ok - host+hook: a captain outcome whose turn ended the last task in flight rewakes main once
+ok - host+hook: a close that turns main-only at its turn rewakes main and leaves a successor watcher that catches the next event
+ok - host+hook: failed at-turn downtime write notifies main despite a healthy successor
+ok - host+hook: the successor a pass-through leaves for main survives the hook's process group teardown
+ok - host+hook: without the mid-turn sweep flag a long turn after a pass-through keeps the one-shot successor
+ok - host+hook: without the mid-turn sweep flag a long turn after a at-turn keeps the one-shot successor
+ok - host+hook: opting the home out of the host mid-turn stops the mid-turn sweep owner
+ok - host+hook: a park stopped mid take-over leaves the take-over to the next park
+FM_TEST_COMPLETE
+exit=0 secs=874

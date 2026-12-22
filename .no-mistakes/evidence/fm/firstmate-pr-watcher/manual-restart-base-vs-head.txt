@@ -1,0 +1,44 @@
+=== base / planned ===
+$ fm-watch-arm.sh
+watcher: started pid=81845 (beacon fresh)
+$ fm-wake-drain.sh --ack-through 0 --recovery-generation 86814.1797917330.clW1R3
+marker after acknowledgement: acked:handling:86814.1797917330.clW1R3
+$ fm-watch-arm.sh --restart   (8s later)
+watcher: started pid=965 (beacon fresh)
+check: rearm-resurface
+marker: announced:downtime:81845.1797917339.WPnJcR
+arm: EXITED (woke the operator)
+=== base / killed ===
+$ fm-watch-arm.sh
+watcher: started pid=81739 (beacon fresh)
+$ fm-wake-drain.sh --ack-through 0 --recovery-generation 87120.1797917330.3dqEWJ
+marker after acknowledgement: acked:handling:87120.1797917330.3dqEWJ
+$ kill -KILL <watcher>
+$ fm-watch-arm.sh    (8s later)
+watcher: started pid=645 (beacon fresh)
+check: rearm-resurface
+marker: announced:downtime:645.1797917342.Cagc3n
+arm: EXITED (woke the operator)
+=== head / planned ===
+$ fm-watch-arm.sh
+watcher: started pid=31905 (beacon fresh)
+$ fm-wake-drain.sh --ack-through 0 --recovery-generation 38566.1797917637.9GZW0h
+marker after acknowledgement: acked:handling:38566.1797917637.9GZW0h
+$ fm-watch-arm.sh --restart   (6s later)
+watcher: started pid=55629 (beacon fresh)
+marker: acked:handling:38566.1797917637.9GZW0h
+arm: still parked
+after a new scout completion:
+watcher: started pid=55629 (beacon fresh)
+signal: <tmp>/lab2-head-planned/state/scout.status
+=== head / killed ===
+$ fm-watch-arm.sh
+watcher: started pid=31895 (beacon fresh)
+$ fm-wake-drain.sh --ack-through 0 --recovery-generation 38440.1797917635.jUC0TB
+marker after acknowledgement: acked:handling:38440.1797917635.jUC0TB
+$ kill -KILL <watcher>
+$ fm-watch-arm.sh    (6s later)
+watcher: started pid=54084 (beacon fresh)
+check: rearm-resurface
+marker: announced:downtime:54084.1797917656.PGw7v4
+arm: EXITED (woke the operator)

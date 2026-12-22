@@ -1,0 +1,19 @@
+1..16
+ok - host+hook: a refused inherited handling restore delivers a failure instead of silent success
+ok - host+hook: a driver returning to an idle worker is stale-handled while away
+ok - host+hook: pass-through survives a lost continuation, retries, and transfers one watcher after acknowledgement
+ok - host+hook: hand-back retry submits only to the idle owning pane without replacing human input
+ok - host+hook: a successor closed before exit_to_main does not suppress the branch-outcome rewake
+ok - host+hook: a refused hand-back becomes a delivered failure notice
+ok - host+hook: an attended main-only pass-through rewakes main and keeps its successor watcher
+ok - host+hook: a captain outcome beside a quiet record rewakes the present captain with no away note
+ok - host+hook: a Claude home without config/supervision-host runs the host at the default engine, and an off file restores the plain arm
+ok - host+hook: the successor a close that turns main-only at its turn leaves for main survives the hook's process group teardown
+ok - host+hook: a successor close that lands during main's turn is delivered at the next turn end
+ok - host+hook: an acknowledgement between arms still leaves one verified replacement running
+ok - host+hook: with the mid-turn sweep flag a long turn after a pass-through keeps checks running and the next park takes over one cycle
+ok - host+hook: with the mid-turn sweep flag a long turn after a at-turn keeps checks running and the next park takes over one cycle
+ok - host+hook: the next park takes over the cycle a main-only pass-through left, so one arm owns it
+ok - host+hook: a successor that cannot be recorded is stopped, and main's next turn end arms a fresh cycle
+FM_TEST_COMPLETE
+exit=0 secs=926

@@ -1,0 +1,7 @@
+1..4
+ok - host+hook: late acknowledgement (empty, clean) keeps the next scout delivery
+ok - host+hook: late acknowledgement (scout, clean) keeps the next scout delivery
+ok - host+hook: late acknowledgement (scout, retained) keeps the next scout delivery
+ok - host+hook: re-arm delivers new bytes without replaying previously presented fleet history
+FM_TEST_COMPLETE
+exit=0 secs=190
